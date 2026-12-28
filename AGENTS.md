@@ -1,6 +1,6 @@
 # linxira-plymouth-theme · Agent 开发规范
 
-> **档位:B 内容仓** · 本仓是 **Linxira OS 的开机/关机 Plymouth 启动主题**(Jimmac spinner + ACPI BGRT 背景 + Linxira 品牌)。
+> **档位:B 内容仓** · 本仓是 **Linxira 的开机/关机 Plymouth 启动主题**(Jimmac spinner + ACPI BGRT 背景 + Linxira 品牌)。
 > 通用条款见工作区总纲 `f:\Linxira-OS\AGENTS.md`,发布与测试口径见
 > `linxira-os/docs/RELEASE_STANDARD.md`,本文件只写本仓特有事项,不复述通用条款。
 
